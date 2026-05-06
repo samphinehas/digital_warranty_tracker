@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Digital Warranty Tracker
 
 A full-stack web application to manage and track product warranties with expiry alerts.
@@ -130,3 +131,6 @@ digital_warranty_tracker/
             ├── AddProduct.jsx
             └── EditProduct.jsx
 ```
+=======
+# digital_warranty_tracker
+>>>>>>> da1c1d983ba7e073a6875b282f65d7899e6bb905
